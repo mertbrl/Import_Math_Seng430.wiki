@@ -2,6 +2,15 @@
 ## Overview
 HEALTH-AI is built with a layered backend architecture and a component-based frontend design to ensure modularity, scalability, and a seamless 7-step educational experience. The system is optimized to deliver a clinical machine learning journey within a target 45-minute timeframe.
 
+## Project Team
+* Zeynep Nur KARABAY (202127011): Product Owner.
+
+* Mert BURSALIOĞLU (202227004): Scrum Master & Lead Developer.
+
+* Yusuf ALİ MERTYÜREK (202127002): Developer & UX Designer.
+
+* Çiğdem TAPKAN (202127401): QA / Documentation Lead.
+
 ### Backend Layers
 The backend is developed using FastAPI and follows SOLID principles to maintain a clean separation of concerns:
 
