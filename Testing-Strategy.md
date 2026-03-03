@@ -1,0 +1,4 @@
+- pytest for backend
+- httpx API tests
+- Manual UI validation
+- Lighthouse & accessibility checks
