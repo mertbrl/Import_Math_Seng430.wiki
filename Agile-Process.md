@@ -1,0 +1,4 @@
+- Scrum methodology
+- Sprint planning via Jira
+- Figma-based UI iteration
+- QA validation before merge
