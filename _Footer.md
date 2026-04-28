@@ -6,7 +6,7 @@ This section contains all official documentation, progress reports, and technica
 ## ⚙️ Sprint 3: Training & Evaluation (Week 7)
 *Focus: Building the model training pipeline and evaluation metrics.* [cite: 18]
 
-* [cite_start]**[Weekly Progress Report - Sprint 3 (PDF)]
+**[Weekly Progress Report - Sprint 3 (PDF)]
 [ImportMath-WeeklyReport(Sprint 3)-1.pdf](https://github.com/user-attachments/files/26722932/ImportMath-WeeklyReport.Sprint.3.-1.pdf)
 
 ***[Technical Test Report - Sprint 3 (PDF)]
@@ -19,13 +19,13 @@ This section contains all official documentation, progress reports, and technica
 
 **[Weekly Progress Report - Sprint 4 (PDF)]
 [ImportMath-WeeklyReport-Sprint4.pdf](https://github.com/user-attachments/files/26722941/ImportMath-WeeklyReport-Sprint4.pdf)
-**: Team velocity, completed stories, and Sprint 5 planning. [cite: 120, 151, 182]
-* **[Full Pipeline Test Report - Sprint 4 (PDF)]
+**: Team velocity, completed stories, and Sprint 5 planning. 
+***[Full Pipeline Test Report - Sprint 4 (PDF)]
 [ImportMath-TestReport-Sprint4.pdf](https://github.com/user-attachments/files/26722958/ImportMath-TestReport-Sprint4.pdf)
-**: End-to-end verification of Steps 1-7, bias detection accuracy, and clinical language audit. [cite: 147, 241, 246]
+**: End-to-end verification of Steps 1-7, bias detection accuracy, and clinical language audit. 
 ### 🏆 Sprint 5: User Testing & Final Polish (Week 10)
 **Focus:** Usability testing with a non-CS participant, Docker optimization, and Lighthouse score perfection.
-* 📄 **[Weekly Progress Report - Sprint 5 (PDF)]:
+***[Weekly Progress Report - Sprint 5 (PDF)]:
 [ImportMath-WeeklyReport-Sprint5.pdf](https://github.com/user-attachments/files/27182777/ImportMath-WeeklyReport-Sprint5.pdf)
  Final burndown, Docker startup time (8s), and overall metrics.
 * 📊 **[Usability Test Report (PDF)]: Participant profile, 7/7 task completion table, and SUS Score (85).
