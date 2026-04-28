@@ -25,7 +25,7 @@ This section contains all official documentation, progress reports, and technica
 **: End-to-end verification of Steps 1-7, bias detection accuracy, and clinical language audit. 
 ### 🏆 Sprint 5: User Testing & Final Polish (Week 10)
 **Focus:** Usability testing with a non-CS participant, Docker optimization, and Lighthouse score perfection.
-***[Weekly Progress Report - Sprint 5 (PDF)]:
+* 📄 **[Weekly Progress Report - Sprint 5 (PDF)]:
 [ImportMath-WeeklyReport-Sprint5.pdf](https://github.com/user-attachments/files/27182777/ImportMath-WeeklyReport-Sprint5.pdf)
  Final burndown, Docker startup time (8s), and overall metrics.
 * 📊 **[Usability Test Report (PDF)]: Participant profile, 7/7 task completion table, and SUS Score (85).
