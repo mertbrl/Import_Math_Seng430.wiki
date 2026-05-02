@@ -3,7 +3,7 @@
 This section contains all official documentation, progress reports, and technical test results for the **ImportMath Health AI** project.
 
 ---
-🏆 # Final Submission Documents
+🏆  Final Submission Documents
 
 * 📄 **[Final Project Report (PDF)]
 [SENG430-IMPORTMATH-FINAL-REPORT.pdf](https://github.com/user-attachments/files/27306591/SENG430-IMPORTMATH-FINAL-REPORT.pdf)
