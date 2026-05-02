@@ -3,6 +3,15 @@
 This section contains all official documentation, progress reports, and technical test results for the **ImportMath Health AI** project.
 
 ---
+🏆 Final Submission Documents
+
+* 📄 **[Final Project Report (PDF)]
+[SENG430-IMPORTMATH-FINAL-REPORT.pdf](https://github.com/user-attachments/files/27306591/SENG430-IMPORTMATH-FINAL-REPORT.pdf)
+: Executive summary detailing architecture, decisions, challenges (Subgroup Bias), and lessons learned.
+
+    📊 [Sprint, Jira & Figma Portfolio (PDF)]
+[IMPORT MATH- FINAL REPORT.pdf](https://github.com/user-attachments/files/27306593/IMPORT.MATH-.FINAL.REPORT.pdf)
+: Comprehensive archive including Sprint Velocity Reports, Cumulative Flow Diagrams, end-to-end Figma UI prototypes, and all sprints' test metrics and burndown charts.
 ## ⚙️ Sprint 3: Training & Evaluation (Week 7)
 *Focus: Building the model training pipeline and evaluation metrics.* [cite: 18]
 
@@ -28,9 +37,13 @@ This section contains all official documentation, progress reports, and technica
 * 📄 **[Weekly Progress Report - Sprint 5 (PDF)]:
 [ImportMath-WeeklyReport-Sprint5.pdf](https://github.com/user-attachments/files/27182777/ImportMath-WeeklyReport-Sprint5.pdf)
  Final burndown, Docker startup time (8s), and overall metrics.
-* 📊 **[Usability Test Report (PDF)]: Participant profile, 7/7 task completion table, and SUS Score (85).
+* 📊 **[Usability Test Report (PDF)]
+[ImportMath - Usability Testing Protocol.pdf](https://github.com/user-attachments/files/27306599/ImportMath.-.Usability.Testing.Protocol.pdf)
+: Participant profile, 7/7 task completion table, and SUS Score (85).
 * 🎥 **[Usability Test Video (MP4)]: Screen recording of the participant completing Steps 1-7 independently.
-* 📈 **[Lighthouse Audit Report (PDF)]: Official proof of 100 Performance, 100 Accessibility, 100 Best Practices, and 91 SEO scores.
+* 📈 **[Lighthouse Audit Report (PDF)]
+[lighthouse_test.pdf](https://github.com/user-attachments/files/27306601/lighthouse_test.pdf)
+: Official proof of 100 Performance, 100 Accessibility, 100 Best Practices, and 91 SEO scores.
 
 #### 🛠️ Accessibility Fix Log (Sprint 5)
 To achieve our perfect 100/100 Lighthouse Accessibility and Performance scores, the following optimizations were implemented during Sprint 5:
