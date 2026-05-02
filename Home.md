@@ -38,11 +38,11 @@ This section contains all official documentation, progress reports, and technica
 
 ## 🏗️ Sprint 1: Foundation & Clinical Context
 *Focus: Project repository setup, Figma UI wireframes, domain coverage plan, and initial clinical context definition.*
-*   📄 **[Weekly Progress Report - Sprint 1 (PDF)]([SENG-430- IMPORTMATH-2.pdf](https://github.com/user-attachments/files/27306773/SENG-430-.IMPORTMATH-2.pdf)**
+*   📄 **[Weekly Progress Report - Sprint 1 (PDF)](https://github.com/user-attachments/files/27306773/SENG-430-.IMPORTMATH-2.pdf)**
 
 ## 🧹 Sprint 2: Data Exploration & Preparation (Week 4)
 *Focus: Implementing CSV upload, target mapping, handling missing values, normalization, and SMOTE for class imbalance.*
-*   📄 **[Weekly Progress Report - Sprint 2 (PDF)]([ImportMath_WeeklyReport-1.pdf](https://github.com/user-attachments/files/27306782/ImportMath_WeeklyReport-1.pdf)**
+*   📄 **[Weekly Progress Report - Sprint 2 (PDF)](https://github.com/user-attachments/files/27306782/ImportMath_WeeklyReport-1.pdf)**
 
 ## ⚙️ Sprint 3: Training & Evaluation (Week 7)
 *Focus: Building the model training pipeline and evaluation metrics.*
