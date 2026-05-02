@@ -36,6 +36,14 @@ This section contains all official documentation, progress reports, and technica
 *   📄 **[Final Project Report (PDF)](https://github.com/user-attachments/files/27306591/SENG430-IMPORTMATH-FINAL-REPORT.pdf):** Executive summary detailing architecture, decisions, challenges (Subgroup Bias), and lessons learned.
 *   📊 **[Sprint, Jira & Figma Portfolio (PDF)](https://github.com/user-attachments/files/27306593/IMPORT.MATH-.FINAL.REPORT.pdf):** Comprehensive archive including Sprint Velocity Reports, Cumulative Flow Diagrams, end-to-end Figma UI prototypes, and all sprints' test metrics and burndown charts.
 
+## 🏗️ Sprint 1: Foundation & Clinical Context
+*Focus: Project repository setup, Figma UI wireframes, domain coverage plan, and initial clinical context definition.*
+*   📄 **[Weekly Progress Report - Sprint 1 (PDF)](ImportMath_WeeklyReport-1.pdf)**
+
+## 🧹 Sprint 2: Data Exploration & Preparation (Week 4)
+*Focus: Implementing CSV upload, target mapping, handling missing values, normalization, and SMOTE for class imbalance.*
+*   📄 **[Weekly Progress Report - Sprint 2 (PDF)](SENG-430-%20IMPORTMATH-2_2.pdf)**
+
 ## ⚙️ Sprint 3: Training & Evaluation (Week 7)
 *Focus: Building the model training pipeline and evaluation metrics.*
 *   📄 **[Weekly Progress Report - Sprint 3 (PDF)](https://github.com/user-attachments/files/26722932/ImportMath-WeeklyReport.Sprint.3.-1.pdf)**
