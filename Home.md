@@ -58,7 +58,7 @@ This section contains all official documentation, progress reports, and technica
 *Focus: Usability testing with a non-CS participant, Docker optimization, and Lighthouse score perfection.*
 *   📄 **[Weekly Progress Report - Sprint 5 (PDF)](https://github.com/user-attachments/files/27182777/ImportMath-WeeklyReport-Sprint5.pdf):** Final burndown, Docker startup time (8s), and overall metrics.
 *   📊 **[Usability Test Report (PDF)](https://github.com/user-attachments/files/27306599/ImportMath.-.Usability.Testing.Protocol.pdf):** Participant profile, 7/7 task completion table, and SUS Score (85).
-*   🎥 **[Usability Test Video (MP4)]:** Screen recording of the participant completing Steps 1-7 independently.
+*   🎥 **https://youtu.be/L58XwYheGzY:** Screen recording of the participant completing Steps 1-7 independently.
 *   📈 **[Lighthouse Audit Report (PDF)](https://github.com/user-attachments/files/27306601/lighthouse_test.pdf):** Official proof of 100 Performance, 100 Accessibility, 100 Best Practices, and 91 SEO scores.
 
 ### 🛠️ Accessibility Fix Log (Sprint 5)
